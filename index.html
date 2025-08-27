@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alex Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white flex flex-col min-h-screen font-[Inter] overflow-y-scroll">
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed top-4 right-4 flex flex-col gap-2 z-50"></div>
+
+  <!-- Hero Section -->
+  <section class="text-center py-28">
+    <h2 class="opacity-0 translate-y-10 text-5xl font-bold mb-3 cursor-pointer hover:text-cyan-400 hover:scale-105 transition duration-300"
+        onclick="showToast('🚀 Hi, I\'m Alex, a Frontend Developer!')"
+        data-animate>
+      Hi, I'm Alex 👋
+    </h2>
+    <p id="typewriter" class="opacity-0 translate-y-10 text-cyan-400 font-medium text-lg" data-animate></p>
+  </section>
+
+ <!-- Skills Section -->
+<section class="flex flex-col items-center py-20 flex-grow
+                bg-gray-900">
+  
+  <h2 class="opacity-0 translate-y-10 text-2xl font-semibold text-cyan-400 mb-10" data-animate>My Skills</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+  <!-- HTML -->
+  <div onclick="showToast('📄 HTML Mastered!')" 
+       class="opacity-0 translate-y-10 text-white bg-gray-800 shadow-lg shadow-black/40 rounded-xl px-6 py-6 font-bold cursor-pointer 
+              hover:bg-cyan-500/20 hover:shadow-xl hover:shadow-cyan-400/30 hover:scale-110 transition transform ring-1 ring-cyan-400/15"
+       data-animate>
+    HTML
+  </div>
+  <!-- CSS -->
+  <div onclick="showToast('🎨 CSS is my paintbrush!')" 
+       class="opacity-0 translate-y-10 text-white bg-gray-800 shadow-lg shadow-black/40 rounded-xl px-6 py-6 font-bold cursor-pointer 
+              hover:bg-pink-500/20 hover:shadow-xl hover:shadow-pink-400/30 hover:scale-110 transition transform ring-1 ring-pink-400/15"
+       data-animate>
+    CSS
+  </div>
+  <!-- JavaScript -->
+  <div onclick="showToast('⚡ JavaScript powers the web!')" 
+       class="opacity-0 translate-y-10 text-white bg-gray-800 shadow-lg shadow-black/40 rounded-xl px-6 py-6 font-bold cursor-pointer 
+              hover:bg-yellow-500/20 hover:shadow-xl hover:shadow-yellow-400/30 hover:scale-110 transition transform ring-1 ring-yellow-400/15"
+       data-animate>
+    JavaScript
+  </div>
+  <!-- Tailwind -->
+  <div onclick="showToast('🌟 Tailwind makes styling fun!')" 
+       class="opacity-0 translate-y-10 text-white bg-gray-800 shadow-lg shadow-black/40 rounded-xl px-6 py-6 font-bold cursor-pointer 
+              hover:bg-green-500/20 hover:shadow-xl hover:shadow-green-400/30 hover:scale-110 transition transform ring-1 ring-green-400/15"
+       data-animate>
+    Tailwind
+  </div>
+</div>
+
+
+ <!-- Project Image -->
+<div class="w-full flex justify-center mb-20">
+  <img id="projectImage" src="image.png" alt="Portfolio showcase" onclick="openLightbox(this)" 
+       class="opacity-0 translate-y-10 rounded-2xl shadow-lg shadow-black/50 hover:shadow-xl hover:shadow-cyan-400/30 hover:scale-105 transition transform object-cover h-64 sm:h-80 md:h-96 max-w-lg cursor-zoom-in"
+       data-animate>
+</div>
+
+</section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 bg-black/80 flex justify-center items-center hidden z-50 cursor-pointer">
+    <img id="lightboxImg" class="max-h-[90vh] max-w-[90vw] rounded-lg shadow-2xl cursor-zoom-in transition-transform duration-300" />
+  </div>
+
+<!-- Footer -->
+<footer onclick="showToast('❤️ Built with Tailwind — © 2025 Alex Portfolio')" 
+        class="opacity-0 translate-y-10 text-center text-gray-400 py-9 text-sm 
+               bg-gray-900 cursor-pointer hover:text-gray-200 transition"
+        data-animate>
+  © 2025 Alex Portfolio. All rights reserved.
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
